@@ -7,7 +7,7 @@
 
     <groupId>com.ukrainetechlabs.betfair</groupId>
     <artifactId>betfair-engine</artifactId>
-    <version>6.1.1</version>
+    <version>6.1.2</version>
     <packaging>jar</packaging>
 
     <name>betfair-engine</name>
@@ -73,12 +73,6 @@
                     <artifactId>okio</artifactId>
                 </exclusion>
             </exclusions>
-        </dependency>
-        <dependency>
-            <groupId>com.squareup.okhttp3</groupId>
-            <artifactId>okhttp-jvm</artifactId>
-            <version>5.5.1</version>
-            <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.squareup.okio</groupId>
@@ -175,6 +169,19 @@
     </build>
 
     <profiles>
+        <profile>
+            <id>okhttp-jvm-for-maven</id>
+            <activation>
+                <jdk>[21,)</jdk>
+            </activation>
+            <dependencies>
+                <dependency>
+                    <groupId>com.squareup.okhttp3</groupId>
+                    <artifactId>okhttp-jvm</artifactId>
+                    <version>5.5.1</version>
+                </dependency>
+            </dependencies>
+        </profile>
         <profile>
             <id>release</id>
             <build>

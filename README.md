@@ -30,7 +30,7 @@ Gradle:
 
 ```groovy
 dependencies {
-    implementation 'com.ukrainetechlabs.betfair:betfair-engine:6.1.1'
+    implementation 'com.ukrainetechlabs.betfair:betfair-engine:6.1.2'
 }
 ```
 
@@ -40,7 +40,7 @@ Maven:
 <dependency>
     <groupId>com.ukrainetechlabs.betfair</groupId>
     <artifactId>betfair-engine</artifactId>
-    <version>6.1.1</version>
+    <version>6.1.2</version>
 </dependency>
 ```
 
