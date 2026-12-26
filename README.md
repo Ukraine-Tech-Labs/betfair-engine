@@ -6,7 +6,7 @@ and a password, interactive login through the Betfair login page for desktop app
 non-interactive login with a client certificate for bots), the Keep-Alive methods, the Navigation
 menu and the Race Status API.
 
-- Product page: https://www.betondroid.com/betengine
+- Product page: https://www.betondroid.com/betfair-engine/
 - Sources: https://github.com/Ukraine-Tech-Labs/betfair-engine
 - API documentation (Javadoc): https://www.betondroid.com/betfair-engine/javadoc/
 - License: [LGPL-3.0-only](COPYING.LESSER)
