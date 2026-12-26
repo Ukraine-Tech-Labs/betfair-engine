@@ -7,6 +7,7 @@ non-interactive login with a client certificate for bots), the Keep-Alive method
 menu and the Race Status API.
 
 - Product page: https://www.betondroid.com/betengine
+- Sources: https://github.com/Ukraine-Tech-Labs/betfair-engine
 - API documentation (Javadoc): https://www.betondroid.com/betfair-engine/javadoc/
 - License: [LGPL-3.0-only](COPYING.LESSER)
 
@@ -25,22 +26,11 @@ The library itself depends on Retrofit 3, OkHttp 5, Gson and the SLF4J API. It i
 
 ## Installation
 
-The library is not on Maven Central yet. Build it and install it into your local Maven repository
-(JDK 21 and Maven are required):
-
-```bash
-git clone https://github.com/Ukraine-Tech-Labs/betfair-engine.git
-cd betfair-engine
-mvn install
-```
-
-For Gradle, also add `mavenLocal()` to `repositories`.
-
 Gradle:
 
 ```groovy
 dependencies {
-    implementation 'com.ukrainetechlabs.betfair:betfair-engine:6.1.0'
+    implementation 'com.ukrainetechlabs.betfair:betfair-engine:6.1.1'
 }
 ```
 
@@ -50,7 +40,7 @@ Maven:
 <dependency>
     <groupId>com.ukrainetechlabs.betfair</groupId>
     <artifactId>betfair-engine</artifactId>
-    <version>6.1.0</version>
+    <version>6.1.1</version>
 </dependency>
 ```
 

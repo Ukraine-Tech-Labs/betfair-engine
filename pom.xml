@@ -7,8 +7,17 @@
 
     <groupId>com.ukrainetechlabs.betfair</groupId>
     <artifactId>betfair-engine</artifactId>
-    <version>6.1.0</version>
+    <version>6.1.1</version>
     <packaging>jar</packaging>
+
+    <name>betfair-engine</name>
+    <description>A Java client engine that implements the Betfair Exchange API</description>
+    <url>https://github.com/Ukraine-Tech-Labs/betfair-engine</url>
+
+    <organization>
+        <name>Ukraine Tech Labs LLC</name>
+        <url>https://www.ukrainetechlabs.com</url>
+    </organization>
 
     <licenses>
         <license>
@@ -17,6 +26,21 @@
             <distribution>repo</distribution>
         </license>
     </licenses>
+
+    <developers>
+        <developer>
+            <name>Anatolii Shuba</name>
+            <email>anatolii.shuba@ukrainetechlabs.com</email>
+            <organization>Ukraine Tech Labs LLC</organization>
+            <organizationUrl>https://www.ukrainetechlabs.com</organizationUrl>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://github.com/Ukraine-Tech-Labs/betfair-engine.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/Ukraine-Tech-Labs/betfair-engine.git</developerConnection>
+        <url>https://github.com/Ukraine-Tech-Labs/betfair-engine</url>
+    </scm>
 
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
@@ -44,16 +68,12 @@
             <artifactId>okhttp</artifactId>
             <version>5.5.1</version>
             <exclusions>
-                <!-- Ok publishes both `okio` (filename automodule) and `okio-jvm` (real module); keep one. -->
                 <exclusion>
                     <groupId>com.squareup.okio</groupId>
                     <artifactId>okio</artifactId>
                 </exclusion>
             </exclusions>
         </dependency>
-        <!-- For Maven the okhttp artifact is a Kotlin multiplatform stub: the classes the library compiles
-             against are in okhttp-jvm. Optional, as logging-interceptor brought it before, so that an app
-             still gets the OkHttp of its platform through okhttp (okhttp-android on Android). -->
         <dependency>
             <groupId>com.squareup.okhttp3</groupId>
             <artifactId>okhttp-jvm</artifactId>
@@ -65,7 +85,6 @@
             <artifactId>okio-jvm</artifactId>
             <version>3.18.2</version>
         </dependency>
-        <!-- API only. The consuming app supplies a binding (Logback, slf4j-android, …). -->
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-api</artifactId>
@@ -87,7 +106,6 @@
 
     <build>
         <resources>
-            <!-- Puts the pom version into version.properties for IBetfairAPI.getLibraryVersion() -->
             <resource>
                 <directory>src/main/resources</directory>
                 <filtering>true</filtering>
@@ -108,7 +126,6 @@
                 <version>3.16.0</version>
                 <configuration>
                     <compilerArgs>
-                        <!-- Retrofit has no module-info: requires-automatic would warn on every build -->
                         <arg>-Xlint:all,-requires-automatic</arg>
                         <arg>-Werror</arg>
                     </compilerArgs>
@@ -130,7 +147,6 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.6.1</version>
                 <configuration>
-                    <!-- Tests stay on the classpath; JPMS would block package-private seams. -->
                     <useModulePath>false</useModulePath>
                     <argLine>-Duser.timezone=Europe/Kyiv</argLine>
                 </configuration>
@@ -143,7 +159,6 @@
                     <doclint>all</doclint>
                     <failOnWarnings>true</failOnWarnings>
                     <notimestamp>true</notimestamp>
-                    <!-- The version on every page, so that it is clear which release the docs describe -->
                     <top>betfair-engine ${project.version}</top>
                     <bottom><![CDATA[betfair-engine ${project.version} · Copyright © 2012–2027 <a href="https://www.ukrainetechlabs.com">Ukraine Tech Labs LLC</a> · LGPL-3.0-only]]></bottom>
                 </configuration>
@@ -158,4 +173,59 @@
             </plugin>
         </plugins>
     </build>
+
+    <profiles>
+        <profile>
+            <id>release</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-jar-plugin</artifactId>
+                        <version>3.5.1</version>
+                        <executions>
+                            <execution>
+                                <id>placeholder-sources</id>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>jar</goal>
+                                </goals>
+                                <configuration>
+                                    <classifier>sources</classifier>
+                                    <classesDirectory>${project.basedir}</classesDirectory>
+                                    <includes>
+                                        <include>README.md</include>
+                                    </includes>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-gpg-plugin</artifactId>
+                        <version>3.2.8</version>
+                        <executions>
+                            <execution>
+                                <id>sign-artifacts</id>
+                                <phase>verify</phase>
+                                <goals>
+                                    <goal>sign</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.sonatype.central</groupId>
+                        <artifactId>central-publishing-maven-plugin</artifactId>
+                        <version>0.12.0</version>
+                        <extensions>true</extensions>
+                        <configuration>
+                            <publishingServerId>central</publishingServerId>
+                            <autoPublish>false</autoPublish>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>
