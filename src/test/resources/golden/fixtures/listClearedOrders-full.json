@@ -1,0 +1,5 @@
+{"clearedOrders":[
+  {"eventTypeId":"1","eventId":"29512345","marketId":"1.234567890","selectionId":47972,"handicap":0.5,"betId":"321000000001","placedDate":"2026-01-02T15:01:00.000Z","persistenceType":"LAPSE","orderType":"LIMIT","side":"BACK",
+   "itemDescription":{"eventTypeDesc":"Soccer","eventDesc":"Arsenal v Chelsea","marketDesc":"Match Odds","marketType":"MATCH_ODDS","marketStartTime":"2026-01-02T15:00:00.000Z","runnerDesc":"Arsenal","numberOfWinners":1,"eachWayDivisor":4.0},
+   "betOutcome":"WON","priceRequested":2.5,"settledDate":"2026-01-02T17:00:00.000Z","lastMatchedDate":"2026-01-02T15:01:30.000Z","betCount":2,"commission":0.75,"priceMatched":2.52,"priceReduced":true,"sizeSettled":10.0,"profit":15.2,"sizeCancelled":0.5,"customerOrderRef":"ord1","customerStrategyRef":"strat1","sourceIdKey":"key1","sourceIdDescription":"desc1"}],
+ "moreAvailable":true}

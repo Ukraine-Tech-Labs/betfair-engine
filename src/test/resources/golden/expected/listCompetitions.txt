@@ -1,0 +1,18 @@
+POST /exchange/betting/rest/v1.0/listCompetitions/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{"betDelayModels":["PASSIVE"],"bspOnly":true,"competitionIds":["10932509"],"eventIds":["29512345"],"eventTypeIds":["7","4339"],"exchangeIds":["1"],"inPlayOnly":true,"marketBettingTypes":["ODDS"],"marketCountries":["GB"],"marketIds":["1.234567890","2.345"],"marketStartTime":{"from":"2026-01-02T01:04:05Z","to":"2026-01-03T04:07:08Z"},"marketTypeCodes":["WIN"],"raceTypes":["Flat","Hurdle"],"textQuery":"ascot","turnInPlayEnabled":false,"venues":["Ascot"],"withOrders":["EXECUTABLE"]},"locale":"en"}
+== response
+[2]
+  [0] = NGCompetitionResult
+    getCompetition = NGCompetition
+      getId = "10932509"
+      getName = "English Premier League"
+    getCompetitionRegion = "GBR"
+    getMarketCount = 3
+  [1] = NGCompetitionResult
+    getCompetition = NGCompetition
+      getId = "81"
+      getName = "Serie A"
+    getCompetitionRegion = null
+    getMarketCount = 0

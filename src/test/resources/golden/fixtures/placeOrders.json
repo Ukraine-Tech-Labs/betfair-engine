@@ -1,0 +1,4 @@
+{"customerRef":"ref1","status":"SUCCESS","marketId":"1.234567890","instructionReports":[
+ {"status":"SUCCESS","orderStatus":"EXECUTION_COMPLETE","instruction":{"orderType":"LIMIT","selectionId":47972,"handicap":0.0,"side":"BACK","limitOrder":{"size":10.0,"price":2.5,"persistenceType":"PERSIST","timeInForce":"FILL_OR_KILL","minFillSize":2.0},"customerOrderRef":"ord1"},"betId":"321000000001","placedDate":"2026-01-02T15:01:00.000Z","averagePriceMatched":2.52,"sizeMatched":10.0},
+ {"status":"FAILURE","errorCode":"INVALID_BET_SIZE","instruction":{"orderType":"LIMIT_ON_CLOSE","selectionId":58805,"handicap":-0.5,"side":"LAY","limitOnCloseOrder":{"liability":20.0,"price":3.0}}},
+ {"status":"SUCCESS","orderStatus":"EXECUTABLE","instruction":{"orderType":"MARKET_ON_CLOSE","selectionId":58806,"handicap":0.0,"side":"BACK","marketOnCloseOrder":{"liability":15.0}},"betId":"321000000003","placedDate":"2026-01-02T15:01:01.000Z"}]}

@@ -1,0 +1,10 @@
+{"type":"GROUP","name":"ROOT","id":"0","children":[
+ {"type":"EVENT_TYPE","name":"Horse Racing","id":"7","children":[
+  {"type":"RACE","name":"1300m 3yo","id":"27247020.1115","countryCode":"GB","venue":"Ascot","startTime":"2026-01-02T14:15:00.000Z","raceNumber":"R1","children":[
+   {"type":"MARKET","name":"Win","id":"1.234567890","exchangeId":"1","marketType":"WIN","marketStartTime":"2026-01-02T14:15:00.000Z","numberOfWinners":"1"}]}]},
+ {"type":"EVENT_TYPE","name":"Soccer","id":"1","children":[
+  {"type":"GROUP","name":"English Soccer","id":"123","children":[
+   {"type":"EVENT","name":"Arsenal v Chelsea","id":"29512345","countryCode":"GB","children":[
+    {"type":"MARKET","name":"Match Odds","id":"1.234567891","exchangeId":"1","marketType":"MATCH_ODDS","marketStartTime":"2026-01-02T15:00:00.000Z","numberOfWinners":"0"},
+    {"type":"GROUP","name":"Specials","id":"124","children":[]}]}]},
+  {"type":"EVENT","name":"Liverpool v Everton","id":"29512346","children":[]}]}]}

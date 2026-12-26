@@ -1,0 +1,12 @@
+POST /exchange/account/rest/v1.0/getAccountFunds/
+X-Application: app-key
+X-Authentication: session-token
+{"wallet":"UK"}
+== response
+NGAccountFundsResponse
+  getAvailableToBetBalance = 1234.56
+  getDiscountRate = 0.1
+  getExposure = -100.25
+  getExposureLimit = -10000.0
+  getPointsBalance = 250
+  getRetainedCommission = 1.5

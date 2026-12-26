@@ -1,0 +1,24 @@
+POST /exchange/betting/rest/v1.0/listMarketProfitAndLoss/
+X-Application: app-key
+X-Authentication: session-token
+{"includeBspBets":true,"includeSettledBets":true,"marketIds":["1.234567890","1.2"],"netOfCommission":true}
+== response
+[2]
+  [0] = NGMarketProfitAndLoss
+    getCommissionApplied = 5.0
+    getMarketId = "1.234567890"
+    getProfitAndLosses = [2]
+      [0] = NGRunnerProfitAndLoss
+        getIfLose = -5.25
+        getIfPlace = 1.5
+        getIfWin = 10.5
+        getSelectionId = 47972
+      [1] = NGRunnerProfitAndLoss
+        getIfLose = 0.0
+        getIfPlace = 0.0
+        getIfWin = -3.0
+        getSelectionId = 58805
+  [1] = NGMarketProfitAndLoss
+    getCommissionApplied = 0.0
+    getMarketId = "1.2"
+    getProfitAndLosses = [0]

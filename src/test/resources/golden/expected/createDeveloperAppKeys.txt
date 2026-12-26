@@ -1,0 +1,31 @@
+POST /exchange/account/rest/v1.0/createDeveloperAppKeys/
+X-Application: null
+X-Authentication: session-token
+{"appName":"MyApp"}
+== response
+NGDeveloperApp
+  getAppId = 4321
+  getAppName = "MyApp"
+  getAppVersions = [2]
+    [0] = NGDeveloperAppVersion
+      getApplicationKey = "live-key"
+      getOwner = "user1"
+      getVendorId = null
+      getVendorSecret = null
+      getVersion = "1.0"
+      getVersionId = 101
+      isActive = false
+      isDelayData = false
+      isOwnerManaged = false
+      isSubscriptionRequired = true
+    [1] = NGDeveloperAppVersion
+      getApplicationKey = "delay-key"
+      getOwner = "user1"
+      getVendorId = "vendor-id"
+      getVendorSecret = "vendor-secret"
+      getVersion = "1.0-DELAY"
+      getVersionId = 102
+      isActive = true
+      isDelayData = true
+      isOwnerManaged = false
+      isSubscriptionRequired = false

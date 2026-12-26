@@ -1,0 +1,27 @@
+POST /exchange/betting/rest/v1.0/listMarketBook/
+X-Application: app-key
+X-Authentication: session-token
+{"customerStrategyRefs":[],"marketIds":["1.234567890"]}
+== response
+[1]
+  [0] = NGMarketBook
+    getBetDelay = 0
+    getBetDelayModels = [0]
+    getKeyLineDescription = null
+    getLastMatchTime = null
+    getMarketId = "1.234567890"
+    getNumberOfActiveRunners = 0
+    getNumberOfRunners = 0
+    getNumberOfWinners = 0
+    getRunners = [0]
+    getStatus = null
+    getSuspendReason = null
+    getTotalAvailable = 0.0
+    getTotalMatched = 0.0
+    getVersion = 0
+    isBspReconciled = false
+    isComplete = false
+    isCrossMatching = false
+    isInplay = false
+    isMarketDataDelayed = false
+    isRunnersVoidable = false

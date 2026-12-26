@@ -1,0 +1,15 @@
+POST /exchange/account/rest/v1.0/getAffiliateRelation/
+X-Application: app-key
+X-Authentication: session-token
+{"vendorClientIds":["client-1","client-2","bad"]}
+== response
+[3]
+  [0] = NGAffiliateRelation
+    getStatus = AFFILIATED
+    getVendorClientId = "client-1"
+  [1] = NGAffiliateRelation
+    getStatus = NOT_AFFILIATED
+    getVendorClientId = "client-2"
+  [2] = NGAffiliateRelation
+    getStatus = INVALID_USER
+    getVendorClientId = "bad"

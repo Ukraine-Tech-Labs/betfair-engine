@@ -1,0 +1,1 @@
+{"type":"GROUP","name":"ROOT","id":"0","children":[{"type":"EVENT_TYPE","name":"Soccer","id":"1","children":[{"type":"MARKET","name":"Not allowed here","id":"1.2","numberOfWinners":"1"}]}]}

@@ -1,0 +1,12 @@
+POST /exchange/betting/rest/v1.0/placeOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"async":true,"customerRef":"ref1","customerStrategyRef":"strat1","instructions":[{"customerOrderRef":"ord1","handicap":0.0,"limitOrder":{"minFillSize":2.0,"persistenceType":"PERSIST","price":2.5,"size":10.0,"timeInForce":"FILL_OR_KILL"},"orderType":"LIMIT","selectionId":47972,"side":"BACK"},{"handicap":-0.5,"limitOnCloseOrder":{"liability":20.0,"price":3.0},"orderType":"LIMIT_ON_CLOSE","selectionId":58805,"side":"LAY"},{"handicap":0.0,"marketOnCloseOrder":{"liability":15.0},"orderType":"MARKET_ON_CLOSE","selectionId":58806,"side":"BACK"}],"marketId":"1.234567890","marketVersion":{"version":4567890123}}
+== response
+NGPlaceExecutionReport
+  getCustomerRef = null
+  getErrorCode = "TOO_MANY_INSTRUCTIONS"
+  getInstructionReports = [0]
+  getMarketId = "1.234567890"
+  getStatus = FAILURE
+  isSuccessfulReport = false

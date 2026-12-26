@@ -1,0 +1,1 @@
+{"customerRef":"u1","status":"SUCCESS","marketId":"1.234567890","instructionReports":[{"status":"SUCCESS","instruction":{"betId":"321000000001","newPersistenceType":"PERSIST"}},{"status":"FAILURE","errorCode":"INVALID_PERSISTENCE_TYPE","instruction":{"betId":"321000000002","newPersistenceType":"LAPSE"}}]}

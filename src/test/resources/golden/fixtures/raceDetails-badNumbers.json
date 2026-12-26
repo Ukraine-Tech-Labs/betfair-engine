@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"1","result":[{"meetingId":"x","sequence":"5","raceId":"a"},{"meetingId":"12","sequence":"y","raceId":"b"},{"meetingId":"7","sequence":"3","raceId":"c"},{"sequence":"4","raceId":"d"},{"meetingId":"","raceId":"e"}]}

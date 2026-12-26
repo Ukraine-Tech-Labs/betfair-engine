@@ -1,0 +1,5 @@
+{"accountStatement":[
+  {"refId":"12345678","itemDate":"2026-01-02T16:00:00.000Z","amount":12.5,"balance":1012.5,"itemClass":"UNKNOWN","itemClassData":{"unknownStatementItem":"{\"avgPrice\":2.5}"},
+   "legacyData":{"avgPrice":2.5,"betSize":10.0,"grossBetAmount":15.0,"deadHeatPriceDivisor":2.0,"avgPriceRaw":2.51,"betType":"B","betCategoryType":"E","commissionRate":"5%","fullMarketName":"Soccer / EPL / Arsenal v Chelsea / Match Odds","selectionName":"Arsenal","marketName":"Match Odds","marketType":"O","transactionType":"ACCOUNT_CREDIT","winLose":"RESULT_WON","placedDate":"2026-01-02T15:01:00.000Z","startDate":"2026-01-02T15:00:00.000Z","selectionId":47972,"eventId":234567890,"eventTypeId":1,"transactionId":7}},
+  {"refId":"1","itemDate":"2026-01-03T16:00:00.000Z","amount":-1.0,"balance":0.0,"itemClass":"UNKNOWN","legacyData":{}}],
+ "moreAvailable":true}

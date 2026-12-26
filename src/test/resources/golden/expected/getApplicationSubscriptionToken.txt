@@ -1,0 +1,6 @@
+POST /exchange/account/rest/v1.0/getApplicationSubscriptionToken/
+X-Application: app-key
+X-Authentication: vendor-session
+{"clientReference":"client-ref","subscriptionLength":12}
+== response
+"sub-token-123"

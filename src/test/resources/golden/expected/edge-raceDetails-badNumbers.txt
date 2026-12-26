@@ -1,0 +1,41 @@
+POST /exchange/scores/json-rpc/v1
+X-Application: app-key
+X-Authentication: session-token
+{"id":1,"jsonrpc":"2.0","method":"ScoresAPING/v1.0/listRaceDetails","params":{"meetingIds":[],"raceIds":[]}}
+== response
+[5]
+  [0] = NGRaceDetails
+    getLastUpdated = null
+    getMeetingId = "x"
+    getRaceId = "a"
+    getRaceStatus = null
+    getResponseCode = null
+    getSequence = 5
+  [1] = NGRaceDetails
+    getLastUpdated = null
+    getMeetingId = "12"
+    getRaceId = "b"
+    getRaceStatus = null
+    getResponseCode = null
+    getSequence = 0
+  [2] = NGRaceDetails
+    getLastUpdated = null
+    getMeetingId = "7"
+    getRaceId = "c"
+    getRaceStatus = null
+    getResponseCode = null
+    getSequence = 3
+  [3] = NGRaceDetails
+    getLastUpdated = null
+    getMeetingId = null
+    getRaceId = "d"
+    getRaceStatus = null
+    getResponseCode = null
+    getSequence = 4
+  [4] = NGRaceDetails
+    getLastUpdated = null
+    getMeetingId = ""
+    getRaceId = "e"
+    getRaceStatus = null
+    getResponseCode = null
+    getSequence = 0

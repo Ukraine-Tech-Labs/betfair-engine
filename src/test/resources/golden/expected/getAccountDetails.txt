@@ -1,0 +1,15 @@
+POST /exchange/account/rest/v1.0/getAccountDetails/
+X-Application: app-key
+X-Authentication: session-token
+{}
+== response
+NGAccountDetailsResponse
+  getCountryCode = "GB"
+  getCurrencyCode = "GBP"
+  getDiscountRate = 0.05
+  getFirstName = "John"
+  getLastName = "Doe"
+  getLocaleCode = "en_GB"
+  getPointsBalance = 100
+  getRegion = "GBR"
+  getTimezone = "Europe/London"

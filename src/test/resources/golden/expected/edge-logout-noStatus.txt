@@ -1,0 +1,11 @@
+POST /api/logout
+X-Application: app-key
+X-Authentication: session-token
+<empty>
+== response
+NGLogoutResponse
+  getError = "NO_SESSION"
+  getProduct = null
+  getStatus = null
+  getToken = null
+  isSuccess = false

@@ -1,0 +1,16 @@
+POST /exchange/betting/rest/v1.0/listMarketCatalogue/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{}}
+== response
+[1]
+  [0] = NGMarketCatalogue
+    getCompetition = null
+    getDescription = null
+    getEvent = null
+    getEventType = null
+    getMarketId = "1.2"
+    getMarketName = "Sparse"
+    getMarketStartTime = null
+    getRunners = [0]
+    getTotalMatched = 0.0

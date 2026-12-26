@@ -1,0 +1,66 @@
+POST /exchange/betting/rest/v1.0/listCurrentOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"betIds":["321000000001"],"customerOrderRefs":["ord1"],"customerStrategyRefs":["strat1"],"dateRange":{"from":"2026-01-02T01:04:05Z","to":"2026-01-03T04:07:08Z"},"fromRecord":10,"includeItemDescription":true,"includeSourceId":true,"marketIds":["1.234567890"],"orderBy":"BY_PLACE_TIME","orderProjection":"EXECUTABLE","recordCount":100,"sortDir":"LATEST_TO_EARLIEST"}
+== response
+NGCurrentOrderSummaryReport
+  getCurrentOrders = [2]
+    [0] = NGCurrentOrderSummary
+      getAveragePriceMatched = 2.52
+      getBetId = "321000000001"
+      getBspLiability = 1.5
+      getCurrentItemDescription = NGCurrentItemDescription
+        getMarketVersion = NGMarketVersion
+          getVersion = 4567890123
+      getCustomerOrderRef = "ord1"
+      getCustomerStrategyRef = "strat1"
+      getHandicap = 0.5
+      getMarketId = "1.234567890"
+      getMatchedDate = 2026-01-02T17:01:30
+      getOrderType = LIMIT
+      getPersistenceType = PERSIST
+      getPlacedDate = 2026-01-02T17:01
+      getPriceSize = NGPriceSize
+        getPrice = 2.5
+        getSize = 10.0
+      getRegulatorAuthCode = "auth"
+      getRegulatorCode = "GIBRALTAR REGULATOR"
+      getSelectionId = 47972
+      getSide = BACK
+      getSizeCancelled = 0.25
+      getSizeLapsed = 0.5
+      getSizeMatched = 4.0
+      getSizeRemaining = 6.0
+      getSizeVoided = 0.125
+      getSourceIdDescription = "desc1"
+      getSourceIdKey = "key1"
+      getStatus = EXECUTABLE
+    [1] = NGCurrentOrderSummary
+      getAveragePriceMatched = 0.0
+      getBetId = "321000000002"
+      getBspLiability = 0.0
+      getCurrentItemDescription = null
+      getCustomerOrderRef = null
+      getCustomerStrategyRef = null
+      getHandicap = 0.0
+      getMarketId = "2.345"
+      getMatchedDate = null
+      getOrderType = MARKET_ON_CLOSE
+      getPersistenceType = LAPSE
+      getPlacedDate = null
+      getPriceSize = NGPriceSize
+        getPrice = 1.01
+        getSize = 2.0
+      getRegulatorAuthCode = null
+      getRegulatorCode = null
+      getSelectionId = 3
+      getSide = LAY
+      getSizeCancelled = 0.0
+      getSizeLapsed = 0.0
+      getSizeMatched = 0.0
+      getSizeRemaining = 0.0
+      getSizeVoided = 0.0
+      getSourceIdDescription = null
+      getSourceIdKey = null
+      getStatus = EXECUTION_COMPLETE
+  isMoreAvailable = true

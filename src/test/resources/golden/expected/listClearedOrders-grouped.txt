@@ -1,0 +1,43 @@
+POST /exchange/betting/rest/v1.0/listClearedOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"betStatus":"SETTLED","fromRecord":0,"groupBy":"MARKET","includeSourceId":false,"recordCount":0}
+== response
+NGClearedOrderSummaryReport
+  getClearedOrders = [1]
+    [0] = NGClearedOrderSummary
+      getBetCount = 3
+      getBetId = null
+      getBetOutcome = null
+      getCommission = 0.75
+      getCustomerOrderRef = null
+      getCustomerStrategyRef = null
+      getEventId = "29512345"
+      getEventTypeId = "1"
+      getHandicap = 0.0
+      getItemDescription = NGItemDescription
+        getEachWayDivisor = 0.0
+        getEventDesc = ""
+        getEventTypeDesc = null
+        getMarketDesc = ""
+        getMarketStartTime = null
+        getMarketType = null
+        getNumberOfWinners = 0
+        getRunnerDesc = ""
+      getLastMatchedDate = null
+      getMarketId = "1.234567890"
+      getOrderType = null
+      getPersistenceType = null
+      getPlacedDate = null
+      getPriceMatched = 0.0
+      getPriceRequested = 0.0
+      getProfit = -12.5
+      getSelectionId = 0
+      getSettledDate = 2026-01-02T19:00
+      getSide = null
+      getSizeCancelled = 0.0
+      getSizeSettled = 30.0
+      getSourceIdDescription = null
+      getSourceIdKey = null
+      isPriceReduced = false
+  isMoreAvailable = false

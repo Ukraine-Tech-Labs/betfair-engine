@@ -1,0 +1,13 @@
+POST /exchange/betting/rest/v1.0/listEvents/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{}}
+== response
+!com.ukrainetechlabs.betfair.engine.exchange.ng.exceptions.BetfairHTMLEncodedException BetfairHTMLEncodedException
+  message = null
+  getFaultCode = 503
+  getFaultString = "JSON is expected but text/html is received"
+  getHtmlDetails = "<!DOCTYPE html>
+<html><head><title>503 Service Unavailable</title></head><body><h1>Service Unavailable</h1></body></html>
+"
+  getMediaType = MediaType: application/json

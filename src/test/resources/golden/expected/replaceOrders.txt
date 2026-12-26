@@ -1,0 +1,50 @@
+POST /exchange/betting/rest/v1.0/replaceOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"async":true,"customerRef":"r1","instructions":[{"betId":"321000000001","newPrice":3.5}],"marketId":"1.234567890","marketVersion":{"version":4567890123}}
+== response
+NGReplaceExecutionReport
+  getCustomerRef = "r1"
+  getErrorCode = null
+  getInstructionReports = [1]
+    [0] = NGReplaceInstructionReport
+      getCancelInstructionReport = NGCancelInstructionReport
+        getCancelledDate = 2026-01-02T17:06
+        getErrorCode = null
+        getInstruction = NGCancelInstruction
+          getBetId = "321000000001"
+          getSizeReduction = 0.0
+        getSizeCancelled = 10.0
+        getStatus = SUCCESS
+        isSuccessfulReport = true
+      getErrorCode = null
+      getPlaceInstructionReport = NGPlaceInstructionReport
+        getAveragePriceMatched = 0.0
+        getBetId = "321000000009"
+        getErrorCode = null
+        getInstruction = NGPlaceInstruction
+          getCustomerOrderRef = null
+          getHandicap = 0.0
+          getLimitOnCloseOrder = null
+          getLimitOrder = NGLimitOrder
+            getBetTargetSize = 0.0
+            getBetTargetType = null
+            getMinFillSize = 0.0
+            getPersistenceType = LAPSE
+            getPrice = 3.5
+            getSize = 10.0
+            getTimeInForce = null
+          getMarketOnCloseOrder = null
+          getOrderType = LIMIT
+          getSelectionId = 47972
+          getSide = BACK
+        getOrderStatus = EXECUTABLE
+        getPlacedDate = 2026-01-02T17:06
+        getSizeMatched = 0.0
+        getStatus = SUCCESS
+        isSuccessfulReport = true
+      getStatus = SUCCESS
+      isSuccessfulReport = true
+  getMarketId = "1.234567890"
+  getStatus = SUCCESS
+  isSuccessfulReport = true

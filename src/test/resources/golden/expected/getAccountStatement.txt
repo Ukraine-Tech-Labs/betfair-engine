@@ -1,0 +1,65 @@
+POST /exchange/account/rest/v1.0/getAccountStatement/
+X-Application: app-key
+X-Authentication: session-token
+{"fromRecord":10,"includeItem":"EXCHANGE","itemDateRange":{"from":"2026-01-02T01:04:05Z","to":"2026-01-03T04:07:08Z"},"locale":"en","recordCount":100,"wallet":"UK"}
+== response
+NGAccountStatementReport
+  getAccountStatement = [2]
+    [0] = NGStatementItem
+      getAmount = 12.5
+      getBalance = 1012.5
+      getItemClass = UNKNOWN
+      getItemClassData = {1}
+        unknownStatementItem = "{"avgPrice":2.5}"
+      getItemDate = 2026-01-02T18:00
+      getLegacyData = NGStatementLegacyData
+        getAvgPrice = 2.5
+        getAvgPriceRaw = 2.51
+        getBetCategoryType = "E"
+        getBetSize = 10.0
+        getBetType = BACK
+        getCommissionRate = "5%"
+        getDeadHeatPriceDivisor = 2.0
+        getEventId = 234567890
+        getEventTypeId = 1
+        getFullMarketName = "Soccer / EPL / Arsenal v Chelsea / Match Odds"
+        getGrossBetAmount = 15.0
+        getMarketName = "Match Odds"
+        getMarketType = O
+        getPlacedDate = 2026-01-02T17:01
+        getSelectionId = 47972
+        getSelectionName = "Arsenal"
+        getStartDate = 2026-01-02T17:00
+        getTransactionId = 7
+        getTransactionType = "ACCOUNT_CREDIT"
+        getWinLose = RESULT_WON
+      getRefId = "12345678"
+    [1] = NGStatementItem
+      getAmount = -1.0
+      getBalance = 0.0
+      getItemClass = UNKNOWN
+      getItemClassData = {0}
+      getItemDate = 2026-01-03T18:00
+      getLegacyData = NGStatementLegacyData
+        getAvgPrice = 0.0
+        getAvgPriceRaw = 0.0
+        getBetCategoryType = null
+        getBetSize = 0.0
+        getBetType = null
+        getCommissionRate = null
+        getDeadHeatPriceDivisor = null
+        getEventId = 0
+        getEventTypeId = 0
+        getFullMarketName = null
+        getGrossBetAmount = 0.0
+        getMarketName = null
+        getMarketType = null
+        getPlacedDate = null
+        getSelectionId = 0
+        getSelectionName = null
+        getStartDate = null
+        getTransactionId = 0
+        getTransactionType = null
+        getWinLose = null
+      getRefId = "1"
+  isMoreAvailable = true

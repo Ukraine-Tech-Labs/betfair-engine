@@ -1,0 +1,1 @@
+{"customerRef":"ref1","status":"FAILURE","errorCode":"MARKET_SUSPENDED","marketId":"1.234567890","instructionReports":[{"status":"FAILURE","errorCode":"ERROR_IN_ORDER","instruction":{"orderType":"LIMIT","selectionId":47972,"handicap":0.0,"side":"BACK","limitOrder":{"size":10.0,"price":2.5,"persistenceType":"LAPSE"}}}]}

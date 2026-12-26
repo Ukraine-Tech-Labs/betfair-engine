@@ -1,0 +1,24 @@
+POST /exchange/betting/rest/v1.0/listEvents/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{}}
+== response
+[2]
+  [0] = NGEventResult
+    getEvent = NGEvent
+      getCountryCode = "GB"
+      getId = "29512345"
+      getName = "Arsenal v Chelsea"
+      getOpenDate = 2026-01-02T17:00
+      getTimezone = "Europe/London"
+      getVenue = "Emirates Stadium"
+    getMarketCount = 42
+  [1] = NGEventResult
+    getEvent = NGEvent
+      getCountryCode = null
+      getId = "29512346"
+      getName = "No optional fields"
+      getOpenDate = null
+      getTimezone = null
+      getVenue = null
+    getMarketCount = 0

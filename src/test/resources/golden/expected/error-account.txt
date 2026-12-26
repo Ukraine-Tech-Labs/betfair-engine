@@ -1,0 +1,18 @@
+POST /exchange/account/rest/v1.0/getAccountFunds/
+X-Application: app-key
+X-Authentication: session-token
+{"wallet":"UK"}
+== response
+!com.ukrainetechlabs.betfair.engine.exchange.ng.exceptions.LAccountingException LAccountingException
+  message = "INVALID_SESSION_INFORMATION (AANGX-0003)"
+  getDetail = AccountExceptionDetail
+    getAccountAPINGException = AccountAPINGException
+      getErrorCode = "INVALID_SESSION_INFORMATION"
+      getErrorDetails = ""
+      getRequestUUID = "prdacc001"
+    getExceptionname = "AccountAPINGException"
+  getFaultCode = "Client"
+  getFaultString = "AANGX-0003"
+  getJson = "{"faultcode":"Client","faultstring":"AANGX-0003","detail":{"AccountAPINGException":{"requestUUID":"prdacc001","errorCode":"INVALID_SESSION_INFORMATION","errorDetails":""},"exceptionname":"AccountAPINGException"}}
+"
+  getMessage = "INVALID_SESSION_INFORMATION (AANGX-0003)"

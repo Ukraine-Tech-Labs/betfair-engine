@@ -1,0 +1,26 @@
+POST /exchange/account/rest/v1.0/listApplicationSubscriptionTokens/
+X-Application: app-key
+X-Authentication: session-token
+{"subscriptionStatus":"ALL"}
+== response
+[2]
+  [0] = NGApplicationSubscription
+    getActivationDateTime = 2026-11-01T12:05
+    getCancellationDateTime = null
+    getClientReference = "client-ref"
+    getCreatedDateTime = 2026-11-01T12:00
+    getExpiredDateTime = null
+    getExpiryDateTime = 2026-12-01T02:00
+    getSubscriptionStatus = ACTIVATED
+    getSubscriptionToken = "tok1"
+    getVendorClientId = "vendor-client-id"
+  [1] = NGApplicationSubscription
+    getActivationDateTime = null
+    getCancellationDateTime = 2026-09-15T03:00
+    getClientReference = null
+    getCreatedDateTime = null
+    getExpiredDateTime = 2026-10-01T03:00
+    getExpiryDateTime = null
+    getSubscriptionStatus = CANCELLED
+    getSubscriptionToken = "tok2"
+    getVendorClientId = null

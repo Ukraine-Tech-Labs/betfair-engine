@@ -1,0 +1,12 @@
+POST /exchange/account/rest/v1.0/listCurrencyRates/
+X-Application: app-key
+X-Authentication: session-token
+{"fromCurrency":"GBP"}
+== response
+[2]
+  [0] = NGCurrencyRate
+    getCurrencyCode = "EUR"
+    getRate = 1.1715
+  [1] = NGCurrencyRate
+    getCurrencyCode = "USD"
+    getRate = 1.2634

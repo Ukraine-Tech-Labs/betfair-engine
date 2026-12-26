@@ -1,0 +1,13 @@
+[{"marketId":"1.234567890","isMarketDataDelayed":true,"status":"OPEN","betDelay":5,"bspReconciled":true,"complete":true,"inplay":true,"numberOfWinners":1,"numberOfRunners":3,"numberOfActiveRunners":2,"lastMatchTime":"2026-01-02T15:10:11.123Z","totalMatched":1000.5,"totalAvailable":2000.25,"crossMatching":true,"runnersVoidable":true,"version":4567890123,"suspendReason":"GOAL",
+  "keyLineDescription":{"keyLine":[{"selectionId":47972,"handicap":-0.5},{"selectionId":58805,"handicap":0.5}]},"betDelayModels":["PASSIVE","DYNAMIC"],
+  "runners":[
+   {"selectionId":47972,"handicap":0.0,"status":"ACTIVE","adjustmentFactor":33.3,"lastPriceTraded":2.5,"totalMatched":500.5,"removalDate":"2026-01-02T14:00:00.000Z",
+    "sp":{"nearPrice":2.4,"farPrice":2.6,"backStakeTaken":[{"price":2.4,"size":10.0}],"layLiabilityTaken":[{"price":2.6,"size":20.0}],"actualSP":2.52},
+    "ex":{"availableToBack":[{"price":2.5,"size":100.0},{"price":2.48,"size":50.0}],"availableToLay":[{"price":2.52,"size":75.0}],"tradedVolume":[{"price":2.5,"size":1000.0}]},
+    "orders":[{"betId":"321000000001","orderType":"LIMIT","status":"EXECUTABLE","persistenceType":"LAPSE","side":"BACK","price":2.5,"size":10.0,"bspLiability":0.0,"placedDate":"2026-01-02T15:01:00.000Z","avgPriceMatched":2.5,"sizeMatched":4.0,"sizeRemaining":6.0,"sizeLapsed":0.5,"sizeCancelled":0.25,"sizeVoided":0.125,"customerOrderRef":"ord1","customerStrategyRef":"strat1"},
+              {"betId":"321000000002","orderType":"MARKET_ON_CLOSE","status":"EXECUTION_COMPLETE","persistenceType":"MARKET_ON_CLOSE","side":"LAY","price":0.0,"size":0.0,"bspLiability":30.0,"placedDate":"2026-01-02T15:02:00.000Z"}],
+    "matches":[{"betId":"321000000001","matchId":"987654321","side":"BACK","price":2.5,"size":4.0,"matchDate":"2026-01-02T15:01:30.000Z"},{"betId":"321000000005","matchId":"987654322","side":"LAY","price":2.52,"size":1.0}],
+    "matchesByStrategy":{"strat1":{"matches":[{"side":"BACK","price":2.5,"size":4.0}]},"strat2":{"matches":[{"side":"LAY","price":2.52,"size":1.0}]}}},
+   {"selectionId":58805,"handicap":-0.5,"status":"REMOVED","removalDate":""},
+   {"selectionId":58806,"handicap":0.0,"status":"WINNER"}]},
+ {"marketId":"2.123456","status":"SUSPENDED","numberOfRunners":0,"version":1}]

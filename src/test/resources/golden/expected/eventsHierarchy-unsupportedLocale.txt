@@ -1,0 +1,7 @@
+GET /exchange/betting/rest/v1/uk/navigation/menu.json
+X-Application: app-key
+X-Authentication: session-token
+<empty>
+== response
+!java.io.IOException IOException: java.io.IOException: Error code 400 was returned: {"code":"UAG-001","message":"Invalid Input"}
+

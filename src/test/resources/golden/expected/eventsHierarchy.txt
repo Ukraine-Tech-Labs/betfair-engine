@@ -1,0 +1,69 @@
+GET /exchange/betting/rest/v1/pt/navigation/menu.json
+X-Application: app-key
+X-Authentication: session-token
+<empty>
+== response
+NGEventHierarchyRoot
+  getChildren = [2]
+    [0] = NGEventHierarchyEventType
+      getChildren = [1]
+        [0] = NGEventHierarchyRace
+          getChildren = [1]
+            [0] = NGEventHierarchyMarket
+              getChildren = [0]
+              getExchangeId = "1"
+              getId = "1.234567890"
+              getMarketStartTime = 2026-01-02T16:15
+              getMarketType = "WIN"
+              getName = "Win"
+              getNumberOfWinners = 1
+              getType = "MARKET"
+          getCountryCode = "GB"
+          getId = "27247020.1115"
+          getName = "1300m 3yo"
+          getRaceNumber = "R1"
+          getStartTime = 2026-01-02T16:15
+          getType = "RACE"
+          getVenue = "Ascot"
+      getId = "7"
+      getName = "Horse Racing"
+      getType = "EVENT_TYPE"
+    [1] = NGEventHierarchyEventType
+      getChildren = [2]
+        [0] = NGEventHierarchyGroup
+          getChildren = [1]
+            [0] = NGEventHierarchyEvent
+              getChildren = [2]
+                [0] = NGEventHierarchyMarket
+                  getChildren = [0]
+                  getExchangeId = "1"
+                  getId = "1.234567891"
+                  getMarketStartTime = 2026-01-02T17:00
+                  getMarketType = "MATCH_ODDS"
+                  getName = "Match Odds"
+                  getNumberOfWinners = 0
+                  getType = "MARKET"
+                [1] = NGEventHierarchyGroup
+                  getChildren = [0]
+                  getId = "124"
+                  getName = "Specials"
+                  getType = "GROUP"
+              getCountryCode = "GB"
+              getId = "29512345"
+              getName = "Arsenal v Chelsea"
+              getType = "EVENT"
+          getId = "123"
+          getName = "English Soccer"
+          getType = "GROUP"
+        [1] = NGEventHierarchyEvent
+          getChildren = [0]
+          getCountryCode = null
+          getId = "29512346"
+          getName = "Liverpool v Everton"
+          getType = "EVENT"
+      getId = "1"
+      getName = "Soccer"
+      getType = "EVENT_TYPE"
+  getId = "0"
+  getName = "ROOT"
+  getType = "GROUP"

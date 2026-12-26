@@ -1,0 +1,30 @@
+POST /exchange/betting/rest/v1.0/cancelOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"instructions":[],"marketId":"1.234567890"}
+== response
+NGCancelExecutionReport
+  getCustomerRef = null
+  getErrorCode = null
+  getInstructionReports = [2]
+    [0] = NGCancelInstructionReport
+      getCancelledDate = null
+      getErrorCode = null
+      getInstruction = NGCancelInstruction
+        getBetId = null
+        getSizeReduction = 0.0
+      getSizeCancelled = 0.0
+      getStatus = null
+      isSuccessfulReport = false
+    [1] = NGCancelInstructionReport
+      getCancelledDate = null
+      getErrorCode = null
+      getInstruction = NGCancelInstruction
+        getBetId = "7"
+        getSizeReduction = 0.0
+      getSizeCancelled = 0.0
+      getStatus = SUCCESS
+      isSuccessfulReport = true
+  getMarketId = "1.234567890"
+  getStatus = null
+  isSuccessfulReport = false

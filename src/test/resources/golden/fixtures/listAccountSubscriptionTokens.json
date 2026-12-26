@@ -1,0 +1,1 @@
+[{"applicationName":"BetOnDroid","applicationVersionId":"12345","subscriptionTokens":[{"subscriptionToken":"tok1","activatedDateTime":"2026-01-01T00:00:00.000Z","expiryDateTime":"2026-02-01T00:00:00.000Z","expiredDateTime":"2026-02-01T00:00:00.000Z","cancellationDateTime":"2026-01-15T00:00:00.000Z","subscriptionStatus":"ACTIVATED"},{"subscriptionToken":"tok2"}]}]

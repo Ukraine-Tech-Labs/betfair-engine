@@ -1,0 +1,6 @@
+POST /exchange/account/rest/v1.0/activateApplicationSubscription/
+X-Application: null
+X-Authentication: session-token
+{"subscriptionToken":"sub-token-123"}
+== response
+SUCCESS

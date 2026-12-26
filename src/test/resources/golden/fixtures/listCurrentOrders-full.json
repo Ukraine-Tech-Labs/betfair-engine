@@ -1,0 +1,4 @@
+{"currentOrders":[
+  {"betId":"321000000001","marketId":"1.234567890","selectionId":47972,"handicap":0.5,"priceSize":{"price":2.5,"size":10.0},"bspLiability":1.5,"side":"BACK","status":"EXECUTABLE","persistenceType":"PERSIST","orderType":"LIMIT","placedDate":"2026-01-02T15:01:00.000Z","matchedDate":"2026-01-02T15:01:30.000Z","averagePriceMatched":2.52,"sizeMatched":4.0,"sizeRemaining":6.0,"sizeLapsed":0.5,"sizeCancelled":0.25,"sizeVoided":0.125,"regulatorAuthCode":"auth","regulatorCode":"GIBRALTAR REGULATOR","customerOrderRef":"ord1","customerStrategyRef":"strat1","sourceIdKey":"key1","sourceIdDescription":"desc1","currentItemDescription":{"marketVersion":{"version":4567890123}}},
+  {"betId":"321000000002","marketId":"2.345","selectionId":3,"priceSize":{"price":1.01,"size":2.0},"side":"LAY","status":"EXECUTION_COMPLETE","persistenceType":"LAPSE","orderType":"MARKET_ON_CLOSE"}],
+ "moreAvailable":true}

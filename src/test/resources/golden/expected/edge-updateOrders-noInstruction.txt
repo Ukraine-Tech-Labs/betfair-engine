@@ -1,0 +1,26 @@
+POST /exchange/betting/rest/v1.0/updateOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"instructions":[{"betId":"321000000001","newPersistenceType":"PERSIST"}],"marketId":"1.234567890"}
+== response
+NGUpdateExecutionReport
+  getCustomerRef = null
+  getErrorCode = null
+  getInstructionReports = [2]
+    [0] = NGUpdateInstructionReport
+      getErrorCode = "X"
+      getInstruction = NGUpdateInstruction
+        getBetId = null
+        getNewPersistenceType = null
+      getStatus = FAILURE
+      isSuccessfulReport = false
+    [1] = NGUpdateInstructionReport
+      getErrorCode = null
+      getInstruction = NGUpdateInstruction
+        getBetId = null
+        getNewPersistenceType = null
+      getStatus = null
+      isSuccessfulReport = false
+  getMarketId = "1.234567890"
+  getStatus = SUCCESS
+  isSuccessfulReport = true

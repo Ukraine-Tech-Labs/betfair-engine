@@ -1,0 +1,6 @@
+POST /exchange/account/rest/v1.0/updateApplicationSubscription/
+X-Application: app-key
+X-Authentication: session-token
+{"subscriptionLength":30,"vendorClientId":"vendor-client-id"}
+== response
+"sub-token-123"

@@ -1,0 +1,36 @@
+POST /exchange/betting/rest/v1.0/listCurrentOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"betIds":[],"customerOrderRefs":[],"customerStrategyRefs":[],"fromRecord":0,"includeItemDescription":false,"includeSourceId":false,"marketIds":[],"recordCount":0}
+== response
+NGCurrentOrderSummaryReport
+  getCurrentOrders = [1]
+    [0] = NGCurrentOrderSummary
+      getAveragePriceMatched = 0.0
+      getBetId = "1"
+      getBspLiability = 0.0
+      getCurrentItemDescription = null
+      getCustomerOrderRef = null
+      getCustomerStrategyRef = null
+      getHandicap = 0.0
+      getMarketId = "1.5"
+      getMatchedDate = null
+      getOrderType = LIMIT
+      getPersistenceType = LAPSE
+      getPlacedDate = 2026-01-02T17:01
+      getPriceSize = NGPriceSize
+        getPrice = 2.0
+        getSize = 2.0
+      getRegulatorAuthCode = null
+      getRegulatorCode = null
+      getSelectionId = 3
+      getSide = null
+      getSizeCancelled = 0.0
+      getSizeLapsed = 0.0
+      getSizeMatched = 0.0
+      getSizeRemaining = 0.0
+      getSizeVoided = 0.0
+      getSourceIdDescription = null
+      getSourceIdKey = null
+      getStatus = EXECUTABLE
+  isMoreAvailable = false

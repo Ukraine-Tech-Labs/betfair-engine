@@ -1,0 +1,24 @@
+POST /exchange/account/rest/v1.0/listAccountSubscriptionTokens/
+X-Application: app-key
+X-Authentication: session-token
+<empty>
+== response
+[1]
+  [0] = NGAccountSubscription
+    getApplicationName = "BetOnDroid"
+    getApplicationVersionId = "12345"
+    getSubscriptionTokens = [2]
+      [0] = NGSubscriptionTokenInfo
+        getActivatedDateTime = 2026-01-01T02:00
+        getCancellationDateTime = 2026-01-15T02:00
+        getExpiredDateTime = 2026-02-01T02:00
+        getExpiryDateTime = 2026-02-01T02:00
+        getSubscriptionStatus = ACTIVATED
+        getSubscriptionToken = "tok1"
+      [1] = NGSubscriptionTokenInfo
+        getActivatedDateTime = null
+        getCancellationDateTime = null
+        getExpiredDateTime = null
+        getExpiryDateTime = null
+        getSubscriptionStatus = null
+        getSubscriptionToken = "tok2"

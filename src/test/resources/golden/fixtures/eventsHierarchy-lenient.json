@@ -1,0 +1,11 @@
+{"type":"GROUP","name":"ROOT","id":"0","children":[
+ {"type":"EVENT_TYPE","name":"Horse Racing","id":"7","children":[
+  {"type":"RACE","name":"R1","id":"27247020.1115","venue":"Ascot","startTime":"2026-01-02T14:15:00.000Z","countryCode":"GB","children":[
+   {"type":"MARKET","name":"Win","id":"1.234567890","marketType":"WIN","marketStartTime":"2026-01-02T14:15:00.000Z","numberOfWinners":"","children":[{"type":"MARKET","name":"Ignored","id":"1.1","numberOfWinners":"1"}]},
+   {"type":"GROUP","name":"Skipped under a race","id":"9","children":[]}]}]},
+ {"type":"EVENT_TYPE","name":"Soccer","id":"1","children":[
+  {"type":"EVENT","name":"Arsenal v Chelsea","id":"29512345","countryCode":"GB","children":[
+   {"type":"RACE","name":"Skipped under an event","id":"1.5","children":[]},
+   {"type":"EVENT_TYPE","name":"Skipped too","id":"2","children":[]},
+   {"type":"EVENT","name":"Sub event","id":"29512399","children":[]},
+   {"type":"MARKET","name":"Match Odds","id":"1.234567891","marketType":"MATCH_ODDS","numberOfWinners":"2"}]}]}]}

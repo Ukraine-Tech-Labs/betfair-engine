@@ -1,0 +1,6 @@
+POST /exchange/account/rest/v1.0/getAccountFunds/
+X-Application: app-key
+X-Authentication: session-token
+{"wallet":"UK"}
+== response
+!java.io.IOException IOException: java.io.IOException: Error code 503 was returned: Service Unavailable

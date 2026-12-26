@@ -1,0 +1,41 @@
+POST /exchange/betting/rest/v1.0/listMarketCatalogue/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{}}
+== response
+[1]
+  [0] = NGMarketCatalogue
+    getCompetition = null
+    getDescription = NGMarketDescription
+      getBetDelayModels = [0]
+      getBettingType = null
+      getClarifications = null
+      getEachWayDivisor = 0.0
+      getLineRangeInfo = NGMarketLineRangeInfo
+        getInterval = 0.0
+        getMarketUnit = null
+        getMaxUnitValue = 0.0
+        getMinUnitValue = 0.0
+      getMarketBaseRate = 0.0
+      getMarketTime = null
+      getMarketType = null
+      getPriceLadderDescription = NGPriceLadderDescription
+        getType = null
+      getRaceType = null
+      getRegulator = null
+      getRules = null
+      getSettleTime = null
+      getSuspendTime = null
+      getWallet = null
+      isBspMarket = false
+      isDiscountAllowed = false
+      isPersistenceEnabled = false
+      isRulesHasDate = false
+      isTurnInPlayEnabled = false
+    getEvent = null
+    getEventType = null
+    getMarketId = "1.3"
+    getMarketName = "No ladder"
+    getMarketStartTime = null
+    getRunners = [0]
+    getTotalMatched = 0.0

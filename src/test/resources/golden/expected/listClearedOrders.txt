@@ -1,0 +1,43 @@
+POST /exchange/betting/rest/v1.0/listClearedOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"betIds":["321000000001"],"betStatus":"SETTLED","customerOrderRefs":["ord1"],"customerStrategyRefs":["strat1","strat2"],"eventIds":["29512345"],"eventTypeIds":["7"],"fromRecord":5,"groupBy":"BET","includeItemDescription":true,"includeSourceId":true,"locale":"en","marketIds":["1.234567890"],"recordCount":50,"runnerIds":[{"handicap":0.5,"marketId":"1.234567890","selectionId":47972}],"settledDateRange":{"from":"2026-01-02T01:04:05Z","to":"2026-01-03T04:07:08Z"},"side":"LAY"}
+== response
+NGClearedOrderSummaryReport
+  getClearedOrders = [1]
+    [0] = NGClearedOrderSummary
+      getBetCount = 2
+      getBetId = "321000000001"
+      getBetOutcome = "WON"
+      getCommission = 0.75
+      getCustomerOrderRef = "ord1"
+      getCustomerStrategyRef = "strat1"
+      getEventId = "29512345"
+      getEventTypeId = "1"
+      getHandicap = 0.5
+      getItemDescription = NGItemDescription
+        getEachWayDivisor = 4.0
+        getEventDesc = "Arsenal v Chelsea"
+        getEventTypeDesc = "Soccer"
+        getMarketDesc = "Match Odds"
+        getMarketStartTime = 2026-01-02T17:00
+        getMarketType = "MATCH_ODDS"
+        getNumberOfWinners = 1
+        getRunnerDesc = "Arsenal"
+      getLastMatchedDate = 2026-01-02T17:01:30
+      getMarketId = "1.234567890"
+      getOrderType = LIMIT
+      getPersistenceType = LAPSE
+      getPlacedDate = 2026-01-02T17:01
+      getPriceMatched = 2.52
+      getPriceRequested = 2.5
+      getProfit = 15.2
+      getSelectionId = 47972
+      getSettledDate = 2026-01-02T19:00
+      getSide = BACK
+      getSizeCancelled = 0.5
+      getSizeSettled = 10.0
+      getSourceIdDescription = "desc1"
+      getSourceIdKey = "key1"
+      isPriceReduced = true
+  isMoreAvailable = true

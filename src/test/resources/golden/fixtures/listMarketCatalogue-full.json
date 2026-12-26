@@ -1,0 +1,7 @@
+[{"marketId":"1.234567890","marketName":"Match Odds","marketStartTime":"2026-01-02T15:00:00.000Z",
+  "description":{"persistenceEnabled":true,"bspMarket":true,"marketTime":"2026-01-02T15:00:00.000Z","suspendTime":"2026-01-02T15:00:01.000Z","settleTime":"2026-01-02T17:00:00.000Z","bettingType":"ODDS","turnInPlayEnabled":true,"marketType":"MATCH_ODDS","regulator":"GIBRALTAR REGULATOR","marketBaseRate":5.0,"discountAllowed":true,"wallet":"UK wallet","rules":"<p>rules</p>","rulesHasDate":true,"eachWayDivisor":4.0,"clarifications":"clar","lineRangeInfo":{"maxUnitValue":100.5,"minUnitValue":0.5,"interval":1.0,"marketUnit":"Goals"},"raceType":"Flat","priceLadderDescription":{"type":"CLASSIC"},"betDelayModels":["PASSIVE","DYNAMIC"]},
+  "totalMatched":12345.67,
+  "runners":[{"selectionId":47972,"runnerName":"Arsenal","handicap":0.0,"sortPriority":1,"metadata":{"runnerId":"47972","JOCKEY_NAME":"A Jockey"}},{"selectionId":58805,"runnerName":"The Draw","handicap":-0.5,"sortPriority":3}],
+  "eventType":{"id":"1","name":"Soccer"},"competition":{"id":"10932509","name":"English Premier League"},
+  "event":{"id":"29512345","name":"Arsenal v Chelsea","countryCode":"GB","timezone":"GMT","venue":"Emirates Stadium","openDate":"2026-01-02T15:00:00.000Z"}},
+ {"marketId":"2.345678901","marketName":"AU market","totalMatched":1.0,"description":{"bettingType":" LINE ","priceLadderDescription":{"type":"LINE_RANGE"}}}]

@@ -1,0 +1,18 @@
+POST /exchange/betting/rest/v1.0/listEvents/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{}}
+== response
+!com.ukrainetechlabs.betfair.engine.exchange.ng.exceptions.LAPINGException LAPINGException
+  message = "INVALID_SESSION_INFORMATION: session expired (ANGX-0003)"
+  getDetail = APINGExceptionDetail
+    getAPINGException = APINGException
+      getErrorCode = "INVALID_SESSION_INFORMATION"
+      getErrorDetails = "session expired"
+      getRequestUUID = "prdang001-abc"
+    getExceptionname = "APINGException"
+  getFaultCode = "Client"
+  getFaultString = "ANGX-0003"
+  getJson = "{"faultcode":"Client","faultstring":"ANGX-0003","detail":{"APINGException":{"requestUUID":"prdang001-abc","errorCode":"INVALID_SESSION_INFORMATION","errorDetails":"session expired"},"exceptionname":"APINGException"}}
+"
+  getMessage = "INVALID_SESSION_INFORMATION: session expired (ANGX-0003)"

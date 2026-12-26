@@ -1,0 +1,8 @@
+POST /exchange/betting/rest/v1.0/listCurrentOrders/
+X-Application: app-key
+X-Authentication: session-token
+{"betIds":[],"customerOrderRefs":[],"customerStrategyRefs":[],"fromRecord":0,"includeItemDescription":false,"includeSourceId":false,"marketIds":[],"recordCount":0}
+== response
+NGCurrentOrderSummaryReport
+  getCurrentOrders = [0]
+  isMoreAvailable = false

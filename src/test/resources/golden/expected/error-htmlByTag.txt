@@ -1,0 +1,15 @@
+POST /exchange/betting/rest/v1.0/listEvents/
+X-Application: app-key
+X-Authentication: session-token
+{"filter":{}}
+== response
+!com.ukrainetechlabs.betfair.engine.exchange.ng.exceptions.BetfairHTMLEncodedException BetfairHTMLEncodedException
+  message = null
+  getFaultCode = 502
+  getFaultString = "JSON is expected but text/html is received"
+  getHtmlDetails = "<html>
+<head><title>502 Bad Gateway</title></head>
+<body><h1>502 Bad Gateway</h1></body>
+</html>
+"
+  getMediaType = MediaType: application/json

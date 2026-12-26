@@ -1,0 +1,13 @@
+POST /api/keepAlive
+X-Application: app-key
+X-Authentication: session-token
+<empty>
+== response
+[2]
+  [0] = NGKeepAliveResponse
+    getError = ""
+    getProduct = "app-key"
+    getStatus = SUCCESS
+    getToken = "new-session-token"
+    isSuccessfulKeepAlive = true
+  [1] = "new-session-token"
